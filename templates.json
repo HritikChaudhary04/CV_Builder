@@ -1,0 +1,347 @@
+{
+ "schema": {
+  "templates": {
+   "classic": {
+    "name": "Classic",
+    "about": "Centred serif heading with ruled sections. The usual choice for university applications.",
+    "font": "pagella",
+    "accent": "#1f3a5f"
+   },
+   "margin": {
+    "name": "Margin",
+    "about": "Section names sit in a wide left margin, so long CVs stay easy to scan.",
+    "font": "latin",
+    "accent": "#7a1f3d"
+   },
+   "compact": {
+    "name": "Compact",
+    "about": "Tight single column in sans serif. Reads cleanly in applicant tracking systems.",
+    "font": "heros",
+    "accent": "#12564a"
+   },
+   "banner": {
+    "name": "Banner",
+    "about": "A coloured heading across the top of page one, plain single column below.",
+    "font": "heros",
+    "accent": "#23395b"
+   },
+   "sidebar": {
+    "name": "Sidebar",
+    "about": "Contact details, skills and languages in a tinted side column.",
+    "font": "heros",
+    "accent": "#2f4858"
+   }
+  },
+  "fonts": {
+   "latin": "Latin Modern",
+   "pagella": "Palatino style",
+   "termes": "Times style",
+   "heros": "Helvetica style"
+  },
+  "accents": [
+   "#1f3a5f",
+   "#7a1f3d",
+   "#12564a",
+   "#2f4858",
+   "#8a4b08",
+   "#4b2e83",
+   "#222222"
+  ],
+  "sections": {
+   "summary": {
+    "title": "Profile",
+    "kind": "text",
+    "help": "Two or three sentences. Say what you do and what you are looking for."
+   },
+   "interests": {
+    "title": "Research interests",
+    "kind": "text",
+    "help": "A short list or a few sentences."
+   },
+   "education": {
+    "title": "Education",
+    "kind": "entry",
+    "one": "degree",
+    "labels": {
+     "title": "Degree",
+     "org": "University or school",
+     "note": "Grade, thesis, supervisor"
+    }
+   },
+   "research": {
+    "title": "Research experience",
+    "kind": "entry",
+    "one": "research role",
+    "labels": {
+     "title": "Role",
+     "org": "Group, department or project",
+     "note": "Supervisor or funder"
+    }
+   },
+   "experience": {
+    "title": "Experience",
+    "kind": "entry",
+    "one": "job",
+    "labels": {
+     "title": "Job title",
+     "org": "Employer",
+     "note": "One-line context"
+    }
+   },
+   "teaching": {
+    "title": "Teaching",
+    "kind": "entry",
+    "one": "teaching role",
+    "labels": {
+     "title": "Role",
+     "org": "Institution",
+     "note": "Courses or level"
+    }
+   },
+   "publications": {
+    "title": "Publications",
+    "kind": "pub",
+    "one": "publication"
+   },
+   "talks": {
+    "title": "Talks and posters",
+    "kind": "line",
+    "one": "talk",
+    "labels": {
+     "title": "Title",
+     "org": "Event",
+     "note": "Place or type"
+    }
+   },
+   "projects": {
+    "title": "Projects",
+    "kind": "entry",
+    "one": "project",
+    "labels": {
+     "title": "Project",
+     "org": "Context or tools",
+     "note": "One-line result"
+    }
+   },
+   "skills": {
+    "title": "Skills",
+    "kind": "pair",
+    "one": "skill group",
+    "labels": {
+     "title": "Group",
+     "note": "Skills"
+    }
+   },
+   "awards": {
+    "title": "Awards and scholarships",
+    "kind": "line",
+    "one": "award",
+    "labels": {
+     "title": "Award",
+     "org": "Given by",
+     "note": "Detail"
+    }
+   },
+   "certifications": {
+    "title": "Certificates and tests",
+    "kind": "line",
+    "one": "certificate",
+    "labels": {
+     "title": "Certificate or test",
+     "org": "Issued by",
+     "note": "Score or detail"
+    }
+   },
+   "service": {
+    "title": "Leadership and service",
+    "kind": "entry",
+    "one": "role",
+    "labels": {
+     "title": "Role",
+     "org": "Organisation",
+     "note": "One-line context"
+    }
+   },
+   "languages": {
+    "title": "Languages",
+    "kind": "pair",
+    "one": "language",
+    "labels": {
+     "title": "Language",
+     "note": "Level"
+    }
+   },
+   "references": {
+    "title": "References",
+    "kind": "ref",
+    "one": "referee"
+   }
+  },
+  "layout": {
+   "academic": {
+    "on": [
+     "interests",
+     "education",
+     "research",
+     "publications",
+     "teaching",
+     "talks",
+     "awards",
+     "skills",
+     "service",
+     "languages",
+     "references"
+    ],
+    "off": [
+     "summary",
+     "projects",
+     "experience",
+     "certifications"
+    ]
+   },
+   "professional": {
+    "on": [
+     "summary",
+     "experience",
+     "projects",
+     "education",
+     "skills",
+     "certifications",
+     "awards",
+     "languages"
+    ],
+    "off": [
+     "service",
+     "teaching",
+     "research",
+     "publications",
+     "interests",
+     "talks",
+     "references"
+    ]
+   }
+  },
+  "sidebar": [
+   "skills",
+   "languages",
+   "certifications",
+   "interests"
+  ],
+  "pubKinds": {
+   "journal": "Journal articles",
+   "conference": "Conference papers",
+   "review": "Under review",
+   "preprint": "Preprints",
+   "thesis": "Theses",
+   "other": "Other"
+  }
+ },
+ "special": {
+  "\\": "\\textbackslash{}",
+  "{": "\\{",
+  "}": "\\}",
+  "$": "\\$",
+  "&": "\\&",
+  "#": "\\#",
+  "%": "\\%",
+  "_": "\\_",
+  "^": "\\textasciicircum{}",
+  "~": "\\textasciitilde{}",
+  "<": "\\textless{}",
+  ">": "\\textgreater{}",
+  "|": "\\textbar{}",
+  "\"": "\\textquotedbl{}",
+  " ": "~",
+  " ": "\\,",
+  " ": "\\,",
+  "​": "",
+  "﻿": "",
+  "–": "--",
+  "—": "---",
+  "‘": "`",
+  "’": "'",
+  "‐": "-",
+  "‑": "-",
+  "“": "``",
+  "”": "''",
+  "…": "\\ldots{}",
+  "•": "\\textbullet{}",
+  "→": "$\\rightarrow$",
+  "←": "$\\leftarrow$",
+  "−": "$-$",
+  "×": "$\\times$",
+  "≤": "$\\leq$",
+  "≥": "$\\geq$",
+  "≈": "$\\approx$",
+  "∞": "$\\infty$",
+  "±": "$\\pm$",
+  "²": "\\textsuperscript{2}",
+  "³": "\\textsuperscript{3}",
+  "°": "\\textdegree{}",
+  "€": "\\texteuro{}"
+ },
+ "common": "\n\\usepackage{microtype}\n\\usepackage{xcolor}\n\\usepackage{graphicx}\n\\usepackage{etoolbox}\n\\usepackage{enumitem}\n\\usepackage{needspace}\n\\usepackage{lastpage}\n\\usepackage{refcount}\n\\usepackage{fancyhdr}\n\n\\definecolor{accent}{HTML}{@FILL@}      % fills and rules\n\\definecolor{accentink}{HTML}{@INK@}   % the accent, dark enough to read as text\n\\definecolor{onaccent}{HTML}{@ON@}    % text placed on the accent\n\\definecolor{quiet}{HTML}{4A4F57}\n\n\\setlength{\\parindent}{0pt}\n\\setlength{\\parskip}{0pt}\n\\setlength{\\emergencystretch}{2em}\n\\raggedbottom\n\\newlength{\\cvgap}\\setlength{\\cvgap}{@GAP@}        % space between entries\n\\newlength{\\cvsecgap}\\setlength{\\cvsecgap}{@SECGAP@} % space above a section\n\n% Page numbers appear only when there is more than one page.\n\\pagestyle{fancy}\\fancyhf{}\n\\renewcommand{\\headrulewidth}{0pt}\n\\newcommand{\\cvfoot}{\\ifnum\\getpagerefnumber{LastPage}>1\n  {\\footnotesize\\color{quiet}@NAME@, page \\thepage\\ of \\getpagerefnumber{LastPage}}\\fi}\n\\cfoot{\\cvfoot}\n\n% \\cvrow{left}{right}: left text wraps, right text stays on the first line.\n\\newsavebox{\\cvbox}\n\\newcommand{\\cvrow}[2]{\\sbox{\\cvbox}{#2}%\n  \\ifdim\\wd\\cvbox>.42\\linewidth \\sbox{\\cvbox}{\\parbox[t]{.42\\linewidth}{\\raggedleft\\strut #2\\strut}}\\fi\n  \\parbox[t]{\\dimexpr\\linewidth-\\wd\\cvbox-\\ifdim\\wd\\cvbox>0pt 1em\\else 0pt\\fi\\relax}{\\raggedright\\strut #1\\strut}%\n  \\hfill\\usebox{\\cvbox}\\par}\n\n\\newlist{cvbullets}{itemize}{1}\n\\setlist[cvbullets]{label=\\textcolor{accentink}{$\\vcenter{\\hbox{\\tiny$\\bullet$}}$},leftmargin=1.1em,labelsep=.45em,\n  topsep=1pt,itemsep=@ITEM@,parsep=0pt,partopsep=0pt}\n\\newlist{cvpubs}{enumerate}{1}\n\\setlist[cvpubs]{label=\\textcolor{quiet}{\\arabic*.},leftmargin=1.8em,labelwidth=1.3em,labelsep=.5em,align=left,\n  topsep=2pt,itemsep=\\cvgap,parsep=0pt,partopsep=0pt}\n\n% Building blocks used by the body. Edit these to restyle the whole CV.\n\\newcommand{\\cvheadstyle}[1]{{\\large\\bfseries\\color{accentink}#1}}\n\\newcommand{\\cvsection}[1]{\\par\\needspace{6\\baselineskip}\\vspace{\\cvsecgap}%\n  \\cvheadstyle{#1}\\par\\nopagebreak\\vspace{-.35\\baselineskip}%\n  {\\color{accent}\\rule{\\linewidth}{.6pt}}\\par\\nopagebreak\\vspace{3pt}}\n% \\cventry{title}{organisation}{place}{dates}{note}\n\\newcommand{\\cventry}[5]{\\par\\needspace{2.5\\baselineskip}%\n  \\cvrow{\\textbf{#1}}{#4}\\nopagebreak\n  \\ifblank{#2#3}{}{\\cvrow{\\emph{#2}}{\\ifblank{#3}{}{\\textcolor{quiet}{#3}}}}%\n  \\ifblank{#5}{}{{\\raggedright #5\\par}}}\n\\newcommand{\\cvline}[2]{\\par\\cvrow{#2}{#1}\\vspace{.4\\cvgap}}   % {date}{text}\n\\newcommand{\\cvpair}[2]{\\par{\\raggedright\\hangindent=1.1em\\textbf{#1}\\ifblank{#1}{}{\\ifblank{#2}{}{: }}#2\\par}\\vspace{.4\\cvgap}}\n\\newcommand{\\cvsub}[1]{\\par\\needspace{3\\baselineskip}\\vspace{2pt}{\\itshape\\color{quiet}#1}\\par\\nopagebreak}\n\\newcommand{\\cvtext}[1]{{\\raggedright #1\\par}}\n% A separator between contact details that disappears where the line breaks.\n\\newcommand{\\cvsep}{\\discretionary{}{}{\\hbox{\\kern.55em{\\color{accent}\\textbar}\\kern.55em}}}\n\\newlength{\\cvphotosize}\n\\newcommand{\\cvphoto}[1]{@PHOTO@}\n",
+ "photo": {
+  "square": "\\includegraphics[width=#1,height=#1]{photo.jpg}",
+  "portrait": "\\includegraphics[width=.86\\dimexpr#1\\relax]{photo.jpg}",
+  "circle": "\\setlength{\\cvphotosize}{#1}\\begin{tikzpicture}\\clip (0,0) circle[radius=.5\\cvphotosize];\\node[inner sep=0pt] {\\includegraphics[width=\\cvphotosize,height=\\cvphotosize]{photo.jpg}};\\end{tikzpicture}"
+ },
+ "geom": {
+  "classic": {
+   "tight": "margin=1.7cm,bottom=1.8cm",
+   "normal": "margin=2.1cm,bottom=2.1cm",
+   "roomy": "margin=2.5cm"
+  },
+  "margin": {
+   "tight": "left=5.2cm,right=1.6cm,top=1.6cm,bottom=1.8cm",
+   "normal": "left=5.7cm,right=1.9cm,top=2cm,bottom=2.1cm",
+   "roomy": "left=6.1cm,right=2.3cm,top=2.4cm,bottom=2.4cm"
+  },
+  "compact": {
+   "tight": "margin=1.5cm,bottom=1.6cm",
+   "normal": "margin=1.8cm,bottom=1.9cm",
+   "roomy": "margin=2.2cm"
+  },
+  "banner": {
+   "tight": "margin=1.6cm,bottom=1.7cm",
+   "normal": "margin=1.9cm,bottom=1.9cm",
+   "roomy": "margin=2.3cm"
+  },
+  "sidebar": {
+   "tight": "left=.8cm,right=1.3cm,top=1.3cm,bottom=1.5cm",
+   "normal": "left=.9cm,right=1.5cm,top=1.5cm,bottom=1.6cm",
+   "roomy": "left=1cm,right=1.8cm,top=1.8cm,bottom=1.8cm"
+  }
+ },
+ "space": {
+  "tight": [
+   "3.5pt",
+   "7pt",
+   "0pt"
+  ],
+  "normal": [
+   "5.5pt",
+   "11pt",
+   "1pt"
+  ],
+  "roomy": [
+   "8pt",
+   "15pt",
+   "2pt"
+  ]
+ },
+ "style": {
+  "classic": "",
+  "margin": "\n% Margin template: section names hang in the left margin.\n\\newlength{\\cvhang}\\setlength{\\cvhang}{3.5cm}\n\\renewcommand{\\cvsection}[1]{\\par\\needspace{6\\baselineskip}\\vspace{\\cvsecgap}%\n  {\\color{accent!45}\\hspace*{-\\dimexpr\\cvhang+.5cm\\relax}\\rule{\\dimexpr\\linewidth+\\cvhang+.5cm\\relax}{.4pt}}\\par\\nopagebreak\\vspace{4pt}%\n  \\leavevmode\\llap{\\smash{\\parbox[t]{\\cvhang}{\\raggedright\\strut\\bfseries\\color{accentink}#1}}\\hspace{.5cm}}%\n  \\par\\nopagebreak\\vspace{-\\baselineskip}\\vspace{-\\parskip}}\n",
+  "compact": "\n% Compact template: heading and rule share one line.\n\\renewcommand{\\cvsection}[1]{\\par\\needspace{6\\baselineskip}\\vspace{\\cvsecgap}%\n  {\\bfseries\\color{accentink}#1}\\hspace{.7em}{\\color{accent!50}\\leaders\\hrule height .75ex depth -.65ex\\hfill\\kern0pt}\\par\\nopagebreak\\vspace{2pt}}\n\\renewcommand{\\cventry}[5]{\\par\\needspace{2.5\\baselineskip}%\n  \\cvrow{\\textbf{#1}\\ifblank{#2}{}{, #2}\\ifblank{#3}{}{\\textcolor{quiet}{, #3}}}{\\small #4}\\nopagebreak\n  \\ifblank{#5}{}{{\\raggedright\\color{quiet}#5\\par}}}\n",
+  "banner": "\n% Banner template: a colour block behind the heading on page one.\n\\newlength{\\cvbannerht}\n\\newsavebox{\\cvbanner}\n",
+  "sidebar": "\n% Sidebar template: tinted side column on every page, set with paracol.\n\\usepackage{paracol}\n\\newlength{\\cvside}\\setlength{\\cvside}{.3\\paperwidth}\n\\AddToHook{shipout/background}{\\put(0,-\\paperheight){\\color{accent!11}\\rule{\\cvside}{\\paperheight}}}\n\\setlength{\\columnsep}{1.5cm}\n\\fancyhfoffset[L]{0pt}\n\\newcommand{\\cvsidestyle}{\\small\n  \\renewcommand{\\cvsection}[1]{\\par\\needspace{6\\baselineskip}\\vspace{\\cvsecgap}%\n    {\\normalsize\\bfseries\\color{accentink}##1}\\par\\nopagebreak\\vspace{3pt}}%\n  \\renewcommand{\\cvpair}[2]{\\par{\\raggedright\\textbf{##1}\\par ##2\\par}\\vspace{\\cvgap}}%\n  \\renewcommand{\\cvline}[2]{\\par{\\raggedright ##2\\ifblank{##1}{}{\\\\\\textcolor{quiet}{##1}}\\par}\\vspace{\\cvgap}}}\n"
+ },
+ "fonts": {
+  "latin": "\\usepackage{iftex}\n\\ifPDFTeX\n  \\usepackage[T1]{fontenc}\n  \\usepackage[utf8]{inputenc}\n  \\usepackage{textcomp}\n  \\usepackage{lmodern}\n  \\def\\rmsubstdefault{lmr}\\def\\sfsubstdefault{lmss}\\def\\ttsubstdefault{lmtt} % symbols a font lacks\n  \\input{glyphtounicode}\\pdfgentounicode=1\n\\else\n  \\usepackage{fontspec}\n  \\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]\n\\fi",
+  "pagella": "\\usepackage{iftex}\n\\ifPDFTeX\n  \\usepackage[T1]{fontenc}\n  \\usepackage[utf8]{inputenc}\n  \\usepackage{textcomp}\n  \\IfFileExists{tgpagella.sty}{\\usepackage{tgpagella}}{\\usepackage{mathpazo}}\n  \\def\\rmsubstdefault{lmr}\\def\\sfsubstdefault{lmss}\\def\\ttsubstdefault{lmtt} % symbols a font lacks\n  \\input{glyphtounicode}\\pdfgentounicode=1\n\\else\n  \\usepackage{fontspec}\n  \\setmainfont{texgyrepagella-regular.otf}[BoldFont=texgyrepagella-bold.otf,ItalicFont=texgyrepagella-italic.otf,BoldItalicFont=texgyrepagella-bolditalic.otf]\n\\fi",
+  "termes": "\\usepackage{iftex}\n\\ifPDFTeX\n  \\usepackage[T1]{fontenc}\n  \\usepackage[utf8]{inputenc}\n  \\usepackage{textcomp}\n  \\IfFileExists{tgtermes.sty}{\\usepackage{tgtermes}}{\\usepackage{mathptmx}}\n  \\def\\rmsubstdefault{lmr}\\def\\sfsubstdefault{lmss}\\def\\ttsubstdefault{lmtt} % symbols a font lacks\n  \\input{glyphtounicode}\\pdfgentounicode=1\n\\else\n  \\usepackage{fontspec}\n  \\setmainfont{texgyretermes-regular.otf}[BoldFont=texgyretermes-bold.otf,ItalicFont=texgyretermes-italic.otf,BoldItalicFont=texgyretermes-bolditalic.otf]\n\\fi",
+  "heros": "\\usepackage{iftex}\n\\ifPDFTeX\n  \\usepackage[T1]{fontenc}\n  \\usepackage[utf8]{inputenc}\n  \\usepackage{textcomp}\n  \\IfFileExists{tgheros.sty}{\\usepackage{tgheros}}{\\usepackage[scaled=.92]{helvet}}\n  \\renewcommand{\\familydefault}{\\sfdefault}\n  \\def\\rmsubstdefault{lmr}\\def\\sfsubstdefault{lmss}\\def\\ttsubstdefault{lmtt} % symbols a font lacks\n  \\input{glyphtounicode}\\pdfgentounicode=1\n\\else\n  \\usepackage{fontspec}\n  \\setmainfont{texgyreheros-regular.otf}[BoldFont=texgyreheros-bold.otf,ItalicFont=texgyreheros-italic.otf,BoldItalicFont=texgyreheros-bolditalic.otf,Scale=.92]\n\\fi"
+ },
+ "supported": " ¡¢£¤¥¦§¨©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖ×ØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõö÷øùúûüýþÿĀāĂăĄąĆćĈĉĊċČčĎďĐđĒēĔĕĖėĘęĚěĜĝĞğĠġĢģĤĥĨĩĪīĬĭĮįİıĲĳĴĵĶķĹĺĻļĽľŁłŃńŅņŇňŊŋŌōŎŏŐőŒœŔŕŖŗŘřŚśŜŝŞşŠšŢţŤťŨũŪūŬŭŮůŰűŲųŴŵŶŷŸŹźŻżŽžƒǄǅǆǇǈǉǊǋǌǍǎǏǐǑǒǓǔǢǣǦǧǨǩǪǫǰǴǵȘșȚțȲȳȷˇ˘˙˛˝฿ḂḃḍḞḟḠḡḥḰḱḷṃṅṇṛṣṭẎẏẐẑẞỲỳ‌‐‑‒–—―‖‘’‚“”„†‡•‰‱‹›※‽⁄⁎⁒₡₤₦₩₫€₱℃№℗℞℠™Ω℧℮←↑→↓〈〉␢␣◦◯♪⟨⟩〈〉ﬀﬁﬂﬃﬄﬅﬆ﻿"
+}
